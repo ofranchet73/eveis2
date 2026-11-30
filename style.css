@@ -1634,3 +1634,528 @@ footer .footer-logo img.logo-img {
         padding: 22px;
     }
 }
+
+
+/* =========================================
+   PAGE A PROPOS - EVEIS CONSULTING
+   Styles strictement isolés
+========================================= */
+
+.about-page {
+    --about-navy: #082d55;
+    --about-blue: #087fc1;
+    --about-pale: #edf4fa;
+    --about-border: #c9dceb;
+    color: var(--about-navy);
+}
+
+.about-page .about-container {
+    width: min(1180px, calc(100% - 64px));
+    margin: 0 auto;
+}
+
+/* INTRODUCTION */
+
+.about-page .about-hero {
+    background: linear-gradient(110deg, #edf4fa, #ffffff);
+    border-bottom: 1px solid var(--about-border);
+}
+
+.about-page .about-hero-inner {
+    min-height: 340px;
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    align-items: center;
+    gap: 50px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.about-page .about-eyebrow {
+    display: block;
+    color: var(--about-blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.about-page .about-hero h1 {
+    font-size: 43px;
+    line-height: 1.1;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.about-page .about-underline {
+    display: block;
+    width: 48px;
+    height: 4px;
+    background: #39b8e8;
+    margin-bottom: 22px;
+}
+
+.about-page .about-hero h2 {
+    font-size: 24px;
+    line-height: 1.5;
+    font-weight: 700;
+}
+
+.about-page .about-experience {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 23px;
+}
+
+.about-page .about-experience strong {
+    font-size: 38px;
+    line-height: 1;
+    color: var(--about-blue);
+}
+
+.about-page .about-experience span {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.about-page .about-portrait {
+    height: 275px;
+    overflow: hidden;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(8, 45, 85, .14);
+}
+
+.about-page .about-portrait img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+
+/* TITRES DE SECTION */
+
+.about-page .about-section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
+.about-page .about-section-heading {
+    margin-bottom: 30px;
+}
+
+.about-page .about-section-heading h2 {
+    color: var(--about-navy);
+    font-size: 27px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+
+/* PARCOURS / FRISE */
+
+.about-page .about-timeline {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    position: relative;
+}
+
+.about-page .about-timeline-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.about-page .about-timeline-date {
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--about-blue);
+    margin-bottom: 15px;
+}
+
+.about-page .about-timeline-marker {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--about-navy);
+    color: white;
+    font-size: 22px;
+    margin-bottom: 17px;
+    box-shadow: 0 0 0 6px var(--about-pale);
+    z-index: 1;
+}
+
+.about-page .about-timeline-card {
+    width: 100%;
+    min-height: 120px;
+    padding: 20px 15px;
+    border: 1px solid var(--about-border);
+    border-radius: 11px;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0, 36, 75, .06);
+}
+
+.about-page .about-company {
+    color: var(--about-blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.about-page .about-timeline-card h3 {
+    font-size: 17px;
+    margin-top: 8px;
+    line-height: 1.3;
+}
+
+.about-page .about-career-detail {
+    display: block;
+    color: #536d86;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+
+/* SIGNATURE */
+
+.about-page .about-signature {
+    padding: 40px 0;
+    background: linear-gradient(110deg, #06294e, #0b477a);
+    color: white;
+}
+
+.about-page .about-heading-light h2,
+.about-page .about-heading-light .about-eyebrow {
+    color: white;
+}
+
+.about-page .about-pillars {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.about-page .about-pillar {
+    position: relative;
+    flex: 1;
+    min-height: 145px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 12px;
+    background: rgba(255,255,255,.07);
+}
+
+.about-page .about-pillar > i {
+    font-size: 31px;
+    color: #70c9f0;
+}
+
+.about-page .about-pillar h3 {
+    color: white;
+    font-size: 21px;
+}
+
+.about-page .about-pillar-number {
+    position: absolute;
+    top: 10px;
+    left: 13px;
+    color: rgba(255,255,255,.5);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.about-page .about-pillar-arrow {
+    color: #70c9f0;
+    font-size: 20px;
+}
+
+
+/* CERTIFICATIONS */
+
+.about-page .about-certifications {
+    background: #f7f9fb;
+}
+
+.about-page .about-cert-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.about-page .about-cert-card {
+    background: white;
+    border: 1px solid var(--about-border);
+    border-radius: 12px;
+    padding: 22px;
+    min-width: 0;
+    box-shadow: 0 3px 12px rgba(0, 36, 75, .05);
+}
+
+.about-page .about-cert-cyber {
+    border-top: 4px solid var(--about-blue);
+}
+
+.about-page .about-cert-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-height: 55px;
+    margin-bottom: 12px;
+}
+
+.about-page .about-cert-icon {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: var(--about-pale);
+    color: var(--about-blue);
+    font-size: 20px;
+}
+
+.about-page .about-cert-heading h3 {
+    font-size: 16px;
+    line-height: 1.3;
+    font-weight: 800;
+}
+
+.about-page .about-cert-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 0;
+    border-top: 1px solid #e7eef4;
+}
+
+.about-page .about-cert-item > div {
+    min-width: 0;
+}
+
+.about-page .about-cert-item strong {
+    display: block;
+    font-size: 14px;
+    line-height: 1.35;
+}
+
+.about-page .about-cert-item span {
+    display: block;
+    color: #64798e;
+    font-size: 12px;
+    line-height: 1.4;
+    margin-top: 3px;
+}
+
+.about-page .about-cert-item time {
+    flex-shrink: 0;
+    padding: 5px 9px;
+    border-radius: 6px;
+    background: var(--about-pale);
+    color: var(--about-navy);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.about-page .about-cert-note {
+    margin-top: 10px;
+    padding: 11px 12px;
+    background: #f1f6fa;
+    border-left: 3px solid var(--about-blue);
+    color: #526a82;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* FORMATION INITIALE */
+
+.about-page .about-education {
+    background: var(--about-pale);
+    border-top: 1px solid var(--about-border);
+    padding: 25px 0;
+}
+
+.about-page .about-education-inner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.about-page .about-education-icon {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--about-navy);
+    color: white;
+    border-radius: 50%;
+    font-size: 23px;
+}
+
+.about-page .about-education h2 {
+    font-size: 19px;
+    margin-bottom: 4px;
+}
+
+.about-page .about-education p {
+    font-size: 13px;
+    color: #60778d;
+}
+
+.about-page .about-education-year {
+    margin-left: auto;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--about-blue);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .about-page .about-hero-inner {
+        grid-template-columns: 1fr .8fr;
+        gap: 25px;
+    }
+
+    .about-page .about-hero h1 {
+        font-size: 36px;
+    }
+
+    .about-page .about-hero h2 {
+        font-size: 20px;
+    }
+
+    .about-page .about-cert-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-page .about-pillars {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 620px) {
+
+    .about-page .about-container {
+        width: calc(100% - 32px);
+    }
+
+    .about-page .about-hero-inner {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding-top: 28px;
+        padding-bottom: 28px;
+    }
+
+    .about-page .about-hero h1 {
+        font-size: 33px;
+    }
+
+    .about-page .about-hero h2 {
+        font-size: 19px;
+    }
+
+    .about-page .about-portrait {
+        height: 280px;
+        max-width: 100%;
+    }
+
+    .about-page .about-section {
+        padding-top: 32px;
+        padding-bottom: 32px;
+    }
+
+    .about-page .about-section-heading h2 {
+        font-size: 23px;
+    }
+
+    .about-page .about-timeline {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .about-page .about-timeline-item {
+        display: grid;
+        grid-template-columns: 90px 48px 1fr;
+        gap: 12px;
+        align-items: center;
+        text-align: left;
+    }
+
+    .about-page .about-timeline-date {
+        font-size: 12px;
+        margin: 0;
+    }
+
+    .about-page .about-timeline-marker {
+        width: 45px;
+        height: 45px;
+        font-size: 17px;
+        margin: 0;
+    }
+
+    .about-page .about-timeline-card {
+        min-height: 0;
+        padding: 13px;
+    }
+
+    .about-page .about-timeline-card h3 {
+        font-size: 14px;
+    }
+
+    .about-page .about-pillars {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .about-page .about-pillar {
+        width: 100%;
+        min-height: 105px;
+    }
+
+    .about-page .about-pillar-arrow {
+        transform: rotate(90deg);
+    }
+
+    .about-page .about-cert-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .about-page .about-cert-card {
+        padding: 18px;
+    }
+
+    .about-page .about-education-inner {
+        gap: 12px;
+    }
+
+    .about-page .about-education h2 {
+        font-size: 15px;
+    }
+
+    .about-page .about-education-year {
+        font-size: 21px;
+    }
+}
